@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang=es>
+
+<head>
+    <meta charset=utf-8>
+    <title>Generador de Exámenes (Offline)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Programa para generar exámenes con preguntas de respuesta múltiple con valores variables, para imprimir y para Moodle">
+    <meta name="keywords" content="exámen, Moodle, aleatorio">
+    <meta name="author" content="Javier F. Panadero">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📝</text></svg>">
+    <style>
+        .center {
+            text-align: center;
+        }
+        @media (max-width: 640px) {
+          footer.center {
+            padding-bottom: 3rem;
+          }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+        <header>
+            <nav>
+                <ul>
+                    <li><strong>📝 Generador de Exámenes</strong></li>
+                </ul>
+                <ul>
+                    <li><a href="#instrucciones-de-uso">Instrucciones</a></li>
+                </ul>
+            </nav>
+        </header>
+        <article>
+            <p id="status" aria-busy="true" class="center">Cargando...</p>
+
+            <form hidden class="grid">
+                <div>
+                    <label for="entrada">Examen de entrada:</label>
+                    <input id="entrada" name="entrada" type="file" accept=".txt" required>
+                </div>
+                <div>
+                    <fieldset>
+                        <legend>Formato de salida:</legend>
+
+                        <div>
+                            <input type="radio" id="papel" name="script" value="papel.py" checked>
+                            <label for="papel">Papel (.txt)</label>
+
+                            <div>
+                                <input type="radio" id="moodle" name="script" value="moodle.py">
+                                <label for="moodle">Moodle (.xml)</label>
+                            </div>
+                        </div>
+                    </fieldset>
+                </div>
+                <div>
+                    <p></p>
+                    <button type="submit">Descargar</button>
+                </div>
+            </form>
+        </article>
+<!-- Begin README.md -->
+<!-- Close README.md -->
+        <footer class="center">
+            <hr />
+            <p>
+              <a
+                href="https://lacienciaparatodos.wordpress.com/2022/07/02/programa-generador-de-examenes-en-papel-y-en-moodle/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Creado por Javier Fernández Panadero y Jorge Barata
+              </a>
+            </p>
+        </footer>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
