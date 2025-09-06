@@ -70,9 +70,9 @@
       <type>calculatedmulti</type>
       <distribution><text>uniform</text>
   </distribution>
-      <minimum><text>20</text>
+      <minimum><text>20.0</text>
   </minimum>
-      <maximum><text>25</text>
+      <maximum><text>25.0</text>
   </maximum>
       <decimals><text>1</text>
   </decimals>
@@ -80,43 +80,43 @@
           <dataset_items>
 <dataset_item>
             <number>1</number>
-            <value>20</value>
+            <value>20.0</value>
           </dataset_item>
 <dataset_item>
             <number>2</number>
-            <value>22</value>
+            <value>22.0</value>
           </dataset_item>
 <dataset_item>
             <number>3</number>
-            <value>23</value>
+            <value>23.0</value>
           </dataset_item>
 <dataset_item>
             <number>4</number>
-            <value>24</value>
+            <value>24.0</value>
           </dataset_item>
 <dataset_item>
             <number>5</number>
-            <value>25</value>
+            <value>25.0</value>
           </dataset_item>
 <dataset_item>
             <number>6</number>
-            <value>20</value>
+            <value>20.0</value>
           </dataset_item>
 <dataset_item>
             <number>7</number>
-            <value>22</value>
+            <value>22.0</value>
           </dataset_item>
 <dataset_item>
             <number>8</number>
-            <value>23</value>
+            <value>23.0</value>
           </dataset_item>
 <dataset_item>
             <number>9</number>
-            <value>24</value>
+            <value>24.0</value>
           </dataset_item>
 <dataset_item>
             <number>10</number>
-            <value>25</value>
+            <value>25.0</value>
           </dataset_item>
 </dataset_items>
 <number_of_items>10</number_of_items>
@@ -188,9 +188,9 @@
       <type>calculatedmulti</type>
       <distribution><text>uniform</text>
   </distribution>
-      <minimum><text>2</text>
+      <minimum><text>2.0</text>
   </minimum>
-      <maximum><text>8</text>
+      <maximum><text>8.0</text>
   </maximum>
       <decimals><text>2</text>
   </decimals>
@@ -198,51 +198,51 @@
           <dataset_items>
 <dataset_item>
             <number>1</number>
-            <value>2</value>
+            <value>2.0</value>
           </dataset_item>
 <dataset_item>
             <number>2</number>
-            <value>4</value>
+            <value>4.0</value>
           </dataset_item>
 <dataset_item>
             <number>3</number>
-            <value>6</value>
+            <value>6.0</value>
           </dataset_item>
 <dataset_item>
             <number>4</number>
-            <value>8</value>
+            <value>8.0</value>
           </dataset_item>
 <dataset_item>
             <number>5</number>
-            <value>2</value>
+            <value>2.0</value>
           </dataset_item>
 <dataset_item>
             <number>6</number>
-            <value>4</value>
+            <value>4.0</value>
           </dataset_item>
 <dataset_item>
             <number>7</number>
-            <value>6</value>
+            <value>6.0</value>
           </dataset_item>
 <dataset_item>
             <number>8</number>
-            <value>8</value>
+            <value>8.0</value>
           </dataset_item>
 <dataset_item>
             <number>9</number>
-            <value>2</value>
+            <value>2.0</value>
           </dataset_item>
 <dataset_item>
             <number>10</number>
-            <value>4</value>
+            <value>4.0</value>
           </dataset_item>
 <dataset_item>
             <number>11</number>
-            <value>6</value>
+            <value>6.0</value>
           </dataset_item>
 <dataset_item>
             <number>12</number>
-            <value>8</value>
+            <value>8.0</value>
           </dataset_item>
 </dataset_items>
 <number_of_items>12</number_of_items>
@@ -329,9 +329,9 @@
       <type>calculatedmulti</type>
       <distribution><text>uniform</text>
   </distribution>
-      <minimum><text>20</text>
+      <minimum><text>20.0</text>
   </minimum>
-      <maximum><text>25</text>
+      <maximum><text>25.0</text>
   </maximum>
       <decimals><text>1</text>
   </decimals>
@@ -339,43 +339,43 @@
           <dataset_items>
 <dataset_item>
             <number>1</number>
-            <value>20</value>
+            <value>20.0</value>
           </dataset_item>
 <dataset_item>
             <number>2</number>
-            <value>22</value>
+            <value>22.0</value>
           </dataset_item>
 <dataset_item>
             <number>3</number>
-            <value>23</value>
+            <value>23.0</value>
           </dataset_item>
 <dataset_item>
             <number>4</number>
-            <value>24</value>
+            <value>24.0</value>
           </dataset_item>
 <dataset_item>
             <number>5</number>
-            <value>25</value>
+            <value>25.0</value>
           </dataset_item>
 <dataset_item>
             <number>6</number>
-            <value>20</value>
+            <value>20.0</value>
           </dataset_item>
 <dataset_item>
             <number>7</number>
-            <value>22</value>
+            <value>22.0</value>
           </dataset_item>
 <dataset_item>
             <number>8</number>
-            <value>23</value>
+            <value>23.0</value>
           </dataset_item>
 <dataset_item>
             <number>9</number>
-            <value>24</value>
+            <value>24.0</value>
           </dataset_item>
 <dataset_item>
             <number>10</number>
-            <value>25</value>
+            <value>25.0</value>
           </dataset_item>
 </dataset_items>
 <number_of_items>10</number_of_items>
@@ -447,9 +447,9 @@
       <type>calculatedmulti</type>
       <distribution><text>uniform</text>
   </distribution>
-      <minimum><text>2</text>
+      <minimum><text>2.0</text>
   </minimum>
-      <maximum><text>8</text>
+      <maximum><text>8.0</text>
   </maximum>
       <decimals><text>2</text>
   </decimals>
@@ -457,51 +457,51 @@
           <dataset_items>
 <dataset_item>
             <number>1</number>
-            <value>2</value>
+            <value>2.0</value>
           </dataset_item>
 <dataset_item>
             <number>2</number>
-            <value>4</value>
+            <value>4.0</value>
           </dataset_item>
 <dataset_item>
             <number>3</number>
-            <value>6</value>
+            <value>6.0</value>
           </dataset_item>
 <dataset_item>
             <number>4</number>
-            <value>8</value>
+            <value>8.0</value>
           </dataset_item>
 <dataset_item>
             <number>5</number>
-            <value>2</value>
+            <value>2.0</value>
           </dataset_item>
 <dataset_item>
             <number>6</number>
-            <value>4</value>
+            <value>4.0</value>
           </dataset_item>
 <dataset_item>
             <number>7</number>
-            <value>6</value>
+            <value>6.0</value>
           </dataset_item>
 <dataset_item>
             <number>8</number>
-            <value>8</value>
+            <value>8.0</value>
           </dataset_item>
 <dataset_item>
             <number>9</number>
-            <value>2</value>
+            <value>2.0</value>
           </dataset_item>
 <dataset_item>
             <number>10</number>
-            <value>4</value>
+            <value>4.0</value>
           </dataset_item>
 <dataset_item>
             <number>11</number>
-            <value>6</value>
+            <value>6.0</value>
           </dataset_item>
 <dataset_item>
             <number>12</number>
-            <value>8</value>
+            <value>8.0</value>
           </dataset_item>
 </dataset_items>
 <number_of_items>12</number_of_items>

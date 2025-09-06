@@ -8,7 +8,7 @@ const __filename = fileURLToPath(import.meta.url)
 const __dirname = dirname(__filename)
 const root = join(__dirname, '..')
 const testsDir = join(root, 'tests')
-const fixturesDir = join(testsDir, 'fixtures')
+const fixturesDir = join(root, 'fixtures')
 
 mkdirSync(fixturesDir, { recursive: true })
 

@@ -1,6 +1,11 @@
 import { VarDef } from './types';
 import { Parser } from 'expr-eval';
 
+export function formatNumber(value: number): string {
+  if (Number.isInteger(value)) return value.toFixed(1);
+  return String(value);
+}
+
 export interface PapelVarValues {
   [name: string]: number;
 }
@@ -92,7 +97,7 @@ export function evaluatePapelExpressions(body: string, varValues: PapelVarValues
   let out = body;
   for (const [expr, value] of map.entries()) {
     const needle = '@@ ' + expr + ' @@';
-    out = out.split(needle).join(String(value));
+    out = out.split(needle).join(formatNumber(value));
   }
   return out;
 }

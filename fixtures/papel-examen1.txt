@@ -1,4 +1,4 @@
-1. Pregunta 1 20, 6
+1. Pregunta 1 20.0, 6.0
 a) Respuesta 1a x1/x3 3.33
 b) Respuesta 1b
 c) Respuesta 1c

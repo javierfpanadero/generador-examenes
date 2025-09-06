@@ -1,5 +1,5 @@
 import { parseHeader, splitQuestions } from './parser';
-import { buildDatasets, replaceForMoodle } from './eval';
+import { buildDatasets, replaceForMoodle, formatNumber } from './eval';
 
 function pad2(n: number): string {
   return n < 9 ? '0' + (n + 1) : String(n + 1);
@@ -66,15 +66,15 @@ export function generateMoodle(input: string): string {
         const longSerie = d.series.length;
         let dxml = `<dataset_definition>\n      <status><text>private</text>\n  </status>\n      <name><text>VARIABLE</text>\n  </name>\n      <type>calculatedmulti</type>\n      <distribution><text>uniform</text>\n  </distribution>\n      <minimum><text>MINIMO</text>\n  </minimum>\n      <maximum><text>MAXIMO</text>\n  </maximum>\n      <decimals><text>DECIMALES</text>\n  </decimals>\n`;
         dxml = dxml.replace('VARIABLE', d.name);
-        dxml = dxml.replace('MINIMO', String(d.min));
-        dxml = dxml.replace('MAXIMO', String(d.max));
+        dxml = dxml.replace('MINIMO', formatNumber(d.min));
+        dxml = dxml.replace('MAXIMO', formatNumber(d.max));
         dxml = dxml.replace('DECIMALES', String(decimals));
         dxml += `<itemcount>${longSerie}</itemcount>\n          <dataset_items>\n`;
         for (let i = 0; i < d.series.length; i++) {
           const val = d.series[i];
           let item = `<dataset_item>\n            <number>NUMERO</number>\n            <value>VALOR</value>\n          </dataset_item>\n`;
           item = item.replace('NUMERO', String(i + 1));
-          item = item.replace('VALOR', String(val));
+          item = item.replace('VALOR', formatNumber(val));
           dxml += item;
         }
         dxml += `</dataset_items>\n<number_of_items>${longSerie}</number_of_items>\n</dataset_definition>\n`;
